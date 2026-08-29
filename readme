@@ -1,367 +1,278 @@
 # Customer 360 Analytics Dataset
-## Executive Metadata Report for Regression, Classification, and Clustering
-
----
 
 ## Executive Overview
 
-The Customer 360 dataset provides a comprehensive view of customer demographics, engagement, transactions, loyalty, customer experience, profitability, and business risk. It is designed to support data-driven decision making across marketing, customer relationship management, revenue optimization, retention, and customer experience management. 【1-9e0f53】
+The Customer 360 dataset provides a unified view of customer demographics, engagement, transactions, loyalty, customer experience, profitability, and risk. It supports three major analytics approaches:
 
-### Business Questions Addressed
-
-| Analytics Technique | Executive Question | Business Outcome |
-|--------------------|--------------------|------------------|
+| Analytics Type | Business Question | Business Impact |
+|---------------|------------------|----------------|
 | Regression | How much will a customer spend or generate? | Revenue Forecasting |
-| Classification | Which customers are likely to churn or respond? | Retention & Targeting |
+| Classification | Which customers are likely to churn or respond? | Retention & Marketing |
 | Clustering | What customer segments exist? | Personalization & Segmentation |
 
 ---
 
-# Dataset Profile
+# Dataset Metadata
+
+## Dataset Characteristics
 
 | Attribute | Description |
 |------------|------------|
-| Dataset Type | Customer Analytics Dataset |
-| Analysis Unit | Individual Customer |
+| Dataset Type | Customer Analytics |
+| Unit of Analysis | Individual Customer |
 | Unique Identifier | Customer_ID |
-| Data Structure | Structured Tabular Dataset |
-| Variable Types | Numerical and Categorical |
-| Primary Business Domains | Marketing, CRM, Customer Experience, Loyalty, Revenue Management |
-| Analytics Readiness | Suitable for Regression, Classification, and Clustering |
-
-【1-9e0f53】
+| Data Structure | Structured Tabular Data |
+| Data Types | Numerical and Categorical |
+| Primary Use | CRM, Marketing, Customer Analytics |
 
 ---
 
-# Business Metadata Framework
+# Business Data Domains
 
-## Customer Demographics
+## Demographic Information
 
-These attributes describe who the customers are.
+**Purpose:** Understand who the customers are.
 
-### Variables
+**Variables**
 - Age
 - Gender
 - Region
 - City Tier
 - Income
 
-### Business Value
-- Customer Profiling
-- Market Segmentation
-- Geographic Analysis
-- Demographic Insights
-
-【1-9e0f53】
+**Business Value**
+- Customer profiling
+- Market segmentation
+- Geographic analysis
 
 ---
 
-## Customer Engagement
+## Engagement Metrics
 
-These variables measure customer interaction with digital platforms and services.
+**Purpose:** Measure customer interaction and digital behavior.
 
-### Variables
+**Variables**
 - Monthly Logins
 - App Usage Score
 - Session Duration
-- Pages per Session
+- Pages Per Session
 
-### Business Value
-- Digital Adoption Tracking
-- User Engagement Assessment
-- Platform Performance Analysis
-
-【1-9e0f53】
+**Business Value**
+- Digital adoption measurement
+- Customer engagement analysis
+- Experience monitoring
 
 ---
 
-## Marketing Effectiveness
+## Marketing Metrics
 
-These metrics evaluate customer responsiveness to marketing activities.
+**Purpose:** Evaluate campaign effectiveness.
 
-### Variables
+**Variables**
 - Email Open Rate
 - Email Click Rate
 - Campaign Response Rate
 - Referral Count
 
-### Business Value
-- Campaign Optimization
-- Marketing ROI Measurement
-- Customer Acquisition Strategy
-
-【1-9e0f53】
+**Business Value**
+- Marketing ROI improvement
+- Customer targeting
+- Campaign optimization
 
 ---
 
-## Purchase and Revenue Metrics
+## Transaction Metrics
 
-These variables describe customer purchasing behavior and revenue contribution.
+**Purpose:** Measure purchasing behavior and revenue generation.
 
-### Variables
+**Variables**
 - Total Orders
-- Orders in Last 90 Days
 - Average Order Value
 - Historical Spend
 - Future 90-Day Spend
 
-### Business Value
-- Revenue Forecasting
-- Demand Planning
-- Customer Value Assessment
-
-【1-9e0f53】
+**Business Value**
+- Revenue analysis
+- Demand forecasting
+- Customer value assessment
 
 ---
 
 ## Customer Experience Metrics
 
-These variables measure satisfaction and service quality.
+**Purpose:** Measure satisfaction and service quality.
 
-### Variables
+**Variables**
 - Support Tickets
 - Complaints
 - Resolution Time
 - Satisfaction Score
 - NPS Score
-- Review Score
 
-### Business Value
-- Customer Satisfaction Improvement
-- Service Quality Monitoring
-- Churn Risk Detection
-
-【1-9e0f53】
+**Business Value**
+- Customer retention
+- Service improvement
+- Churn prevention
 
 ---
 
-## Loyalty and Retention Metrics
+## Loyalty Metrics
 
-These variables capture customer loyalty and long-term relationship value.
+**Purpose:** Assess long-term customer relationships.
 
-### Variables
+**Variables**
 - Loyalty Points
 - Membership Level
-- Historical Customer Lifetime Value
+- Customer Lifetime Value (CLV)
 
-### Business Value
-- Loyalty Program Evaluation
-- Premium Customer Identification
-- Retention Strategy Development
-
-【1-9e0f53】
+**Business Value**
+- Loyalty program evaluation
+- Premium customer identification
+- Retention planning
 
 ---
 
-## Profitability and Risk Metrics
+## Risk and Profitability Metrics
 
-These variables measure financial contribution and business risk.
+**Purpose:** Evaluate financial contribution and risk exposure.
 
-### Variables
+**Variables**
 - Gross Margin
 - Service Cost
-- Expected Value at Risk
 - Expected Net Benefit
+- Expected Value at Risk
 
-### Business Value
-- Profit Optimization
-- Risk Assessment
-- Resource Allocation
-
-【1-9e0f53】
+**Business Value**
+- Profitability optimization
+- Risk monitoring
+- Resource allocation
 
 ---
 
-# Executive Analytics View
+# Regression Analytics
 
-## Regression Analytics
+## Business Question
 
-### Objective
-Predict future numerical outcomes.
-
-### Typical Business Questions
-
-- How much will a customer spend in the next 90 days?
-- What is the expected customer lifetime value?
-- What future revenue can be expected?
-- What net benefit will a customer generate?
-
-### Potential Target Variables
-
-- Future 90-Day Spend
-- Historical CLV
-- Average Order Value
-- Expected Net Benefit
-
-### Executive Outcome
-
-Regression supports forecasting, financial planning, and revenue optimization.
-
-**Key Executive Question:**  
 **How much?**
 
-【1-9e0f53】
+### Example Predictions
 
----
-
-## Classification Analytics
-
-### Objective
-Predict customer categories or business events.
-
-### Typical Business Questions
-
-- Which customers are likely to churn?
-- Which customers will respond to marketing campaigns?
-- Which customers are likely to become premium members?
-
-### Potential Target Variables
-
-- Churn
-- Membership Level
-- Campaign Response Status
+| Target Variable | Business Use Case |
+|-----------------|------------------|
+| Future 90-Day Spend | Revenue Forecasting |
+| Customer Lifetime Value | Customer Valuation |
+| Average Order Value | Sales Planning |
+| Expected Net Benefit | Profit Forecasting |
 
 ### Executive Outcome
 
-Classification supports retention management, customer targeting, and decision automation.
-
-**Key Executive Question:**  
-**Who?**
-
-【1-9e0f53】
+Predict future customer value and revenue potential.
 
 ---
 
-## Clustering Analytics
+# Classification Analytics
 
-### Objective
-Identify naturally occurring customer groups.
+## Business Question
 
-### Typical Business Questions
+**Who?**
 
-- Which customer segments exist?
-- Which customers behave similarly?
-- How can marketing be personalized for different customer groups?
+### Example Predictions
 
-### Potential Customer Segments
+| Target Variable | Business Use Case |
+|-----------------|------------------|
+| Churn | Customer Retention |
+| Membership Level | Loyalty Management |
+| Campaign Response | Marketing Optimization |
+
+### Executive Outcome
+
+Identify customers likely to take a specific action.
+
+---
+
+# Clustering Analytics
+
+## Business Question
+
+**Which segments exist?**
+
+### Example Customer Segments
 
 | Segment | Characteristics |
 |----------|----------------|
-| High-Value Customers | High spend and strong loyalty |
-| Digital Enthusiasts | High engagement and app usage |
-| Growth Opportunity Customers | Moderate value with high potential |
+| High-Value Customers | High spending and high loyalty |
+| Digital Enthusiasts | High app and website engagement |
+| Growth Customers | Moderate value with growth potential |
 | Service Intensive Customers | Frequent support interactions |
 | At-Risk Customers | Low engagement and churn indicators |
 
 ### Executive Outcome
 
-Clustering enables personalized marketing, product recommendations, and differentiated service strategies.
-
-**Key Executive Question:**  
-**What segments exist?**
-
-【1-9e0f53】
+Enable personalized strategies for different customer groups.
 
 ---
 
-# Key Executive KPIs
+# Executive KPIs
 
 ## Revenue KPIs
-
 - Future 90-Day Spend
 - Historical Spend
 - Average Order Value
 
 ## Customer KPIs
-
 - Customer Lifetime Value
 - Loyalty Points
 - Membership Level
 
 ## Retention KPIs
-
-- Churn
-- Retention Response Probability
+- Churn Rate
+- Retention Probability
 
 ## Experience KPIs
-
-- Customer Satisfaction Score
-- Net Promoter Score (NPS)
+- Satisfaction Score
+- NPS Score
 - Review Score
 
 ## Profitability KPIs
-
 - Gross Margin
 - Expected Net Benefit
 
 ## Risk KPIs
-
 - Expected Value at Risk
 
-【1-9e0f53】
-
 ---
 
-# Data Quality Summary
-
-### Observations
-
-- Missing values exist in several variables.
-- Numerical attributes are measured on different scales.
-- Categorical variables require encoding.
-- Data normalization is recommended before clustering analysis.
-
-### Recommended Data Preparation
-
-1. Missing Value Treatment
-2. Outlier Detection
-3. Feature Scaling
-4. Categorical Encoding
-5. Feature Engineering
-
-【1-9e0f53】
-
----
-
-# Analytics Maturity Framework
+# Executive Analytics Journey
 
 ## Descriptive Analytics
-
 **What happened?**
-
-- Customer Profiles
-- Revenue Reports
-- Segment Summaries
+- Customer profiling
+- Revenue reporting
+- Segmentation summaries
 
 ## Predictive Analytics
-
 **What will happen?**
-
-- Churn Prediction
-- Spend Forecasting
-- Customer Lifetime Value Prediction
+- Spend prediction
+- Churn prediction
+- Customer value prediction
 
 ## Prescriptive Analytics
-
 **What should we do?**
-
-- Retention Offer Optimization
-- Marketing Budget Allocation
-- Customer Prioritization
-- Personalized Engagement Strategies
-
-【1-9e0f53】
+- Optimize retention offers
+- Improve campaign targeting
+- Personalize customer engagement
 
 ---
 
-# Executive Summary
+# Executive Takeaway
 
-| Technique | Purpose | Key Business Question |
-|-----------|----------|----------------------|
+| Technique | Focus | Key Question |
+|------------|-------|-------------|
 | Regression | Predict numerical outcomes | How much? |
-| Classification | Predict categories or events | Who? |
-| Clustering | Identify similar customer groups | What segments exist? |
+| Classification | Predict customer behavior | Who? |
+| Clustering | Discover customer segments | Which groups exist? |
 
-### Final Takeaway
+**In simple terms:**
 
-Regression predicts future customer value. Classification predicts customer behavior. Clustering discovers meaningful customer segments. Together, these techniques transform customer data into actionable business intelligence that drives growth, retention, profitability, and competitive advantage. 【1-9e0f53】
+- Regression predicts future value.
+- Classification
