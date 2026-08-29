@@ -1,278 +1,157 @@
-# Customer 360 Analytics Dataset
-
-## Executive Overview
-
-The Customer 360 dataset provides a unified view of customer demographics, engagement, transactions, loyalty, customer experience, profitability, and risk. It supports three major analytics approaches:
-
-| Analytics Type | Business Question | Business Impact |
-|---------------|------------------|----------------|
-| Regression | How much will a customer spend or generate? | Revenue Forecasting |
-| Classification | Which customers are likely to churn or respond? | Retention & Marketing |
-| Clustering | What customer segments exist? | Personalization & Segmentation |
-
----
-
-# Dataset Metadata
-
-## Dataset Characteristics
-
-| Attribute | Description |
-|------------|------------|
-| Dataset Type | Customer Analytics |
-| Unit of Analysis | Individual Customer |
-| Unique Identifier | Customer_ID |
-| Data Structure | Structured Tabular Data |
-| Data Types | Numerical and Categorical |
-| Primary Use | CRM, Marketing, Customer Analytics |
-
----
-
-# Business Data Domains
-
-## Demographic Information
-
-**Purpose:** Understand who the customers are.
-
-**Variables**
-- Age
-- Gender
-- Region
-- City Tier
-- Income
-
-**Business Value**
-- Customer profiling
-- Market segmentation
-- Geographic analysis
-
----
-
-## Engagement Metrics
-
-**Purpose:** Measure customer interaction and digital behavior.
-
-**Variables**
-- Monthly Logins
-- App Usage Score
-- Session Duration
-- Pages Per Session
-
-**Business Value**
-- Digital adoption measurement
-- Customer engagement analysis
-- Experience monitoring
-
----
-
-## Marketing Metrics
-
-**Purpose:** Evaluate campaign effectiveness.
-
-**Variables**
-- Email Open Rate
-- Email Click Rate
-- Campaign Response Rate
-- Referral Count
-
-**Business Value**
-- Marketing ROI improvement
-- Customer targeting
-- Campaign optimization
-
----
-
-## Transaction Metrics
-
-**Purpose:** Measure purchasing behavior and revenue generation.
-
-**Variables**
-- Total Orders
-- Average Order Value
-- Historical Spend
-- Future 90-Day Spend
-
-**Business Value**
-- Revenue analysis
-- Demand forecasting
-- Customer value assessment
-
----
-
-## Customer Experience Metrics
-
-**Purpose:** Measure satisfaction and service quality.
-
-**Variables**
-- Support Tickets
-- Complaints
-- Resolution Time
-- Satisfaction Score
-- NPS Score
-
-**Business Value**
-- Customer retention
-- Service improvement
-- Churn prevention
-
----
-
-## Loyalty Metrics
-
-**Purpose:** Assess long-term customer relationships.
-
-**Variables**
-- Loyalty Points
-- Membership Level
-- Customer Lifetime Value (CLV)
-
-**Business Value**
-- Loyalty program evaluation
-- Premium customer identification
-- Retention planning
-
----
-
-## Risk and Profitability Metrics
-
-**Purpose:** Evaluate financial contribution and risk exposure.
-
-**Variables**
-- Gross Margin
-- Service Cost
-- Expected Net Benefit
-- Expected Value at Risk
-
-**Business Value**
-- Profitability optimization
-- Risk monitoring
-- Resource allocation
-
----
-
-# Regression Analytics
-
-## Business Question
-
-**How much?**
-
-### Example Predictions
-
-| Target Variable | Business Use Case |
-|-----------------|------------------|
-| Future 90-Day Spend | Revenue Forecasting |
-| Customer Lifetime Value | Customer Valuation |
-| Average Order Value | Sales Planning |
-| Expected Net Benefit | Profit Forecasting |
-
-### Executive Outcome
-
-Predict future customer value and revenue potential.
-
----
-
-# Classification Analytics
-
-## Business Question
-
-**Who?**
-
-### Example Predictions
-
-| Target Variable | Business Use Case |
-|-----------------|------------------|
-| Churn | Customer Retention |
-| Membership Level | Loyalty Management |
-| Campaign Response | Marketing Optimization |
-
-### Executive Outcome
-
-Identify customers likely to take a specific action.
-
----
-
-# Clustering Analytics
-
-## Business Question
-
-**Which segments exist?**
-
-### Example Customer Segments
-
-| Segment | Characteristics |
-|----------|----------------|
-| High-Value Customers | High spending and high loyalty |
-| Digital Enthusiasts | High app and website engagement |
-| Growth Customers | Moderate value with growth potential |
-| Service Intensive Customers | Frequent support interactions |
-| At-Risk Customers | Low engagement and churn indicators |
-
-### Executive Outcome
-
-Enable personalized strategies for different customer groups.
-
----
-
-# Executive KPIs
-
-## Revenue KPIs
-- Future 90-Day Spend
-- Historical Spend
-- Average Order Value
-
-## Customer KPIs
-- Customer Lifetime Value
-- Loyalty Points
-- Membership Level
-
-## Retention KPIs
-- Churn Rate
-- Retention Probability
-
-## Experience KPIs
-- Satisfaction Score
-- NPS Score
-- Review Score
-
-## Profitability KPIs
-- Gross Margin
-- Expected Net Benefit
-
-## Risk KPIs
-- Expected Value at Risk
-
----
-
-# Executive Analytics Journey
-
-## Descriptive Analytics
-**What happened?**
-- Customer profiling
-- Revenue reporting
-- Segmentation summaries
-
-## Predictive Analytics
-**What will happen?**
-- Spend prediction
-- Churn prediction
-- Customer value prediction
-
-## Prescriptive Analytics
-**What should we do?**
-- Optimize retention offers
-- Improve campaign targeting
-- Personalize customer engagement
-
----
-
-# Executive Takeaway
-
-| Technique | Focus | Key Question |
-|------------|-------|-------------|
-| Regression | Predict numerical outcomes | How much? |
-| Classification | Predict customer behavior | Who? |
-| Clustering | Discover customer segments | Which groups exist? |
-
-**In simple terms:**
-
-- Regression predicts future value.
-- Classification
+Customer 360 Analytics Dataset
+Feature Metadata Dictionary
+
+This document provides the metadata dictionary for the Customer 360 Analytics Dataset, including feature descriptions, business meanings, and intended analytics usage.
+
+1. Customer Identification
+Customer_ID
+Description: Unique identifier assigned to each customer.
+Business Purpose: Uniquely identifies and tracks individual customers.
+Data Type: Identifier
+Analytics Usage: Used for customer tracking and reporting; not used directly as a modeling feature.
+2. Demographic Features
+Age
+Description: Customer age in years.
+Business Meaning: Represents the customer's life stage and potential purchasing behavior.
+Analytics Usage:
+Spending prediction
+Churn prediction
+Customer segmentation
+Gender
+Description: Gender of the customer.
+Business Meaning: Helps identify demographic patterns and preferences.
+Possible Values:
+Male
+Female
+Other
+Analytics Usage:
+Classification
+Customer segmentation
+Region
+Description: Geographic region where the customer resides.
+Business Meaning: Helps identify regional differences in customer behavior.
+Analytics Usage:
+Classification
+Clustering
+Market segmentation
+City_Tier
+Description: Classification of the customer's location based on the development level of the city.
+Business Meaning: Represents differences in purchasing power, infrastructure, and accessibility.
+Analytics Usage:
+Spend forecasting
+Customer segmentation
+Income
+Description: Annual income of the customer.
+Business Meaning: Indicates the customer's purchasing capacity.
+Analytics Usage:
+Spend prediction
+Customer value prediction
+Customer segmentation
+3. Digital Engagement Features
+Monthly_Logins
+Description: Number of times the customer logs in during a month.
+Business Meaning: Measures the customer's digital platform engagement.
+Analytics Usage:
+Churn prediction
+Customer segmentation
+Avg_Session_Minutes
+Description: Average duration of a customer session in minutes.
+Business Meaning: Indicates the depth of customer engagement.
+Analytics Usage:
+Behavioral segmentation
+Retention modeling
+Pages_Per_Session
+Description: Average number of pages viewed during each customer session.
+Business Meaning: Measures browsing depth and digital engagement.
+Analytics Usage:
+Churn prediction
+Engagement scoring
+App_Usage_Score
+Description: Composite score representing the customer's overall application usage.
+Business Meaning: Measures overall digital activity and engagement.
+Analytics Usage:
+Customer segmentation
+Retention analysis
+4. Marketing Features
+Email_Open_Rate
+Description: Percentage of marketing emails opened by the customer.
+Business Meaning: Measures customer interest and engagement with marketing communications.
+Analytics Usage:
+Campaign response prediction
+Customer engagement analysis
+Email_Click_Rate
+Description: Percentage of marketing emails that resulted in a customer click.
+Business Meaning: Indicates the effectiveness of marketing campaigns and customer engagement.
+Analytics Usage:
+Marketing optimization
+Customer targeting
+Campaigns_Received
+Description: Number of marketing campaigns received by the customer.
+Business Meaning: Measures the customer's exposure to marketing communications.
+Analytics Usage:
+Response modeling
+Marketing effectiveness analysis
+Campaign_Response_Rate
+Description: Percentage of marketing campaigns that resulted in a customer response.
+Business Meaning: Measures the customer's responsiveness to marketing campaigns.
+Analytics Usage:
+Classification
+Campaign optimization
+Referral_Count
+Description: Number of successful referrals generated by the customer.
+Business Meaning: Indicates customer advocacy and loyalty.
+Analytics Usage:
+Loyalty assessment
+High-value customer identification
+5. Commerce Features
+Wishlist_Items
+Description: Number of products saved to the customer's wishlist.
+Business Meaning: Indicates potential purchase intent.
+Analytics Usage:
+Demand forecasting
+Conversion analysis
+Cart_Abandonment_Rate
+Description: Percentage of shopping carts abandoned before purchase.
+Business Meaning: Indicates potential purchase friction and barriers to conversion.
+Analytics Usage:
+Churn prediction
+Conversion optimization
+Total_Orders
+Description: Total number of orders placed by the customer historically.
+Business Meaning: Measures the customer's overall purchasing frequency.
+Analytics Usage:
+Customer valuation
+Customer segmentation
+Orders_Last_90_Days
+Description: Number of orders placed by the customer during the last 90 days.
+Business Meaning: Captures recent purchasing activity.
+Analytics Usage:
+Churn analysis
+Spend forecasting
+Avg_Order_Value
+Description: Average monetary value of each customer transaction.
+Business Meaning: Indicates the customer's typical spending level.
+Analytics Usage:
+Revenue forecasting
+Customer value prediction
+Total_Historical_Spend
+Description: Total amount spent by the customer across all historical transactions.
+Business Meaning: Represents the customer's cumulative revenue contribution.
+Analytics Usage:
+Customer lifetime value modeling
+Customer segmentation
+Future_90_Day_Spend
+Description: Expected amount the customer will spend during the following 90 days.
+Business Meaning: Represents the customer's potential near-term revenue contribution.
+Analytics Usage:
+Primary regression target variable
+Revenue forecasting
+Customer value prediction
+6. Customer Service Features
+Support_Tickets
+Description: Number of support requests raised by the customer.
+Business Meaning: Indicates the customer's level of interaction with customer support and potential service-related issues.
+Analytics Usage:
+Churn prediction
+Customer experience analysis
+Customer segmentation
