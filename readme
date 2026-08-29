@@ -1,0 +1,207 @@
+# Customer 360 Analytics Dataset: Executive Metadata Report
+
+## Dataset Overview
+
+The Customer 360 dataset is a comprehensive customer analytics repository designed to support strategic decision-making across marketing, customer relationship management (CRM), customer retention, revenue growth, and profitability optimization. Each observation represents an individual customer and contains demographic, behavioral, transactional, engagement, loyalty, service, and financial information. 【1-6eaf30】
+
+### Business Objective
+
+The dataset enables organizations to answer three critical business questions:
+
+1. **Regression:** How much will customers spend or generate in value?
+2. **Classification:** Which customers are likely to churn, respond, or belong to a specific category?
+3. **Clustering:** What customer segments naturally exist within the customer base?
+
+【1-6eaf30】
+
+---
+
+# Data Structure
+
+## Grain of Analysis
+
+- One row represents one customer.
+- Unique Customer Identifier: `Customer_ID / CustomerID`.
+- Structured tabular dataset containing both numerical and categorical attributes.
+
+【1-6eaf30】
+
+---
+
+# Major Data Domains
+
+## 1. Customer Demographics
+
+These variables describe who the customers are.
+
+### Example Attributes
+- Age
+- Gender
+- Region
+- City Tier
+- Income
+
+### Executive Value
+- Market segmentation
+- Regional performance analysis
+- Target customer identification
+
+【1-6eaf30】
+
+---
+
+## 2. Digital Engagement
+
+These variables measure how customers interact with digital platforms.
+
+### Example Attributes
+- Monthly Logins
+- App Usage Score
+- Average Session Duration
+- Pages Per Session
+
+### Executive Value
+- Digital adoption monitoring
+- Customer engagement assessment
+- Customer experience measurement
+
+【1-6eaf30】
+
+---
+
+## 3. Marketing Performance
+
+These variables measure campaign effectiveness.
+
+### Example Attributes
+- Email Open Rate
+- Email Click Rate
+- Campaign Response Rate
+- Referral Count
+
+### Executive Value
+- Marketing ROI analysis
+- Campaign effectiveness evaluation
+- Customer targeting optimization
+
+【1-6eaf30】
+
+---
+
+## 4. Transaction and Revenue
+
+These variables represent customer purchasing behavior.
+
+### Example Attributes
+- Total Orders
+- Average Order Value
+- Historical Spend
+- Future 90-Day Spend
+
+### Executive Value
+- Revenue forecasting
+- Customer value estimation
+- Sales performance monitoring
+
+【1-6eaf30】
+
+---
+
+## 5. Customer Service and Experience
+
+These variables capture post-purchase experiences.
+
+### Example Attributes
+- Support Tickets
+- Complaints
+- Resolution Time
+- Satisfaction Score
+- NPS Score
+
+### Executive Value
+- Service quality assessment
+- Customer retention improvement
+- Experience management
+
+【1-6eaf30】
+
+---
+
+## 6. Loyalty and Customer Value
+
+These variables measure customer loyalty and long-term value.
+
+### Example Attributes
+- Loyalty Points
+- Membership Level
+- Historical Customer Lifetime Value (CLV)
+
+### Executive Value
+- Loyalty program effectiveness
+- Premium customer identification
+- Customer value management
+
+【1-6eaf30】
+
+---
+
+## 7. Financial and Risk Metrics
+
+These variables estimate profitability and business risk.
+
+### Example Attributes
+- Gross Margin
+- Service Cost
+- Expected Value at Risk
+- Expected Net Benefit
+
+### Executive Value
+- Profitability analysis
+- Risk management
+- Resource allocation decisions
+
+【1-6eaf30】
+
+---
+
+# Machine Learning Opportunities
+
+## Regression Analytics
+
+### Executive Question
+
+**How much revenue, spend, profit, or customer value will be generated?**
+
+### Potential Target Variables
+
+- Future 90-Day Spend
+- Historical CLV
+- Average Order Value
+- Expected Net Benefit
+
+### Typical Business Applications
+
+- Revenue forecasting
+- Customer value prediction
+- Budget planning
+- Profit forecasting
+
+### Executive Insight
+
+Regression predicts continuous business outcomes and answers the question:
+
+> "How much?"
+
+【1-6eaf30】
+
+---
+
+## Classification Analytics
+
+### Executive Question
+
+**Which customers belong to a specific business category?**
+
+### Potential Target Variables
+
+- Churn (Yes/No)
